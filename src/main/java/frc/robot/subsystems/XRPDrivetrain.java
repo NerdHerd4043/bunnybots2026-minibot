@@ -18,8 +18,8 @@ public class XRPDrivetrain extends SubsystemBase {
 
   // The XRP has the left and right motors set to
   // channels 0 and 1 respectively
-  private final XRPMotor m_leftMotor = new XRPMotor(0);
-  private final XRPMotor m_rightMotor = new XRPMotor(1);
+  private final XRPMotor m_leftMotor = new XRPMotor(2);
+  private final XRPMotor m_rightMotor = new XRPMotor(3);
 
   // The XRP has onboard encoders that are hardcoded
   // to use DIO pins 4/5 and 6/7 for the left and right
@@ -38,7 +38,7 @@ public class XRPDrivetrain extends SubsystemBase {
     resetEncoders();
 
     // Invert right side since motor is flipped
-    m_leftMotor.setInverted(true);
+    m_leftMotor.setInverted(false);
   }
 
   public void arcadeDrive(double xaxisSpeed, double zaxisRotate) {
